@@ -12,9 +12,9 @@ const business = {
   hours: "Consulta disponibilidad por WhatsApp",
   services: [
     {name:"Corte", description:"Corte adaptado a tu estilo y tipo de cabello.", price:"14 €"},
-    {name:"Barba", description:"Perfilado y acabado de barba.", price:""},
-    {name:"Corte + barba", description:"Servicio combinado para un acabado completo.", price:""},
-    {name:"Servicio personalizado", description:"Consulta disponibilidad y necesidades concretas.", price:""}
+    {name:"Barba", description:"Perfilado y acabado de barba.", price:"8 €"},
+    {name:"Corte + barba", description:"Servicio combinado para un acabado completo.", price:"20 €"},
+    {name:"Servicio personalizado", description:"Consulta disponibilidad y necesidades concretas.", price:"Consultar"}
   ]
 };
 
