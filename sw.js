@@ -1,4 +1,4 @@
-const CACHE = 'hair-factory-v4';
+const CACHE = 'hair-factory-v4.1';
 const CORE = [
   './', './index.html', './styles.css', './app.js', './manifest.webmanifest',
   './404.html', './robots.txt', './assets/logo.png', './assets/catalogo-estilos.jpg',
